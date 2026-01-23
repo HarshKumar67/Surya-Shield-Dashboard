@@ -57,6 +57,15 @@ Surya Shield follows a **4-layer hybrid sandwich design**, where each layer perf
 
 ---
 
+## 🌐 Live Deployment (Vercel)
+
+🚀 **Surya Shield – Live Project**  
+🔗 [(Link)](https://surya-shield-dashboard-7utajl171-harshero03-gmailcoms-projects.vercel.app)
+
+> This live deployment showcases the interactive visualization, concept flow, and project presentation in an accessible web format.
+
+---
+
 ## 🌱 Key Advantages
 
 - Passive cooling (no electricity required)
